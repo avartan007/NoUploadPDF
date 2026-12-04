@@ -31,3 +31,7 @@ User Browser (Next.js App Router + TypeScript)
 | **NoUploadPDF** | 18 local browser PDF tools | `avartan007/NoUploadPDF` |
 | **NoUploadAI** | Browser-native document RAG & PDF chat | `avartan007/NoUploadAI` |
 | **NoUploadIMG** | 14 local browser image tools | `avartan007/NoUploadIMG` |
+
+## Non-Commercial & Privacy Notice
+
+This is a free, non-commercial educational/portfolio project provided **as-is** under the MIT License. No third-party analytics, ad pixels, or tracking SDKs are included. For privacy, data-erasure (India DPDP), or copyright/takedown requests, please open an issue on this repository or refer to `SECURITY.md`.
